@@ -1,0 +1,15 @@
+# ignore the venv folder
+.venv/
+
+# ignore OSX Finder's files
+.DS_Store
+
+# ignore C++ Build folder
+build/
+
+# ignore Python bytecode cache folder
+__pycache__/
+
+# Python notes history
+.pytest_cache/
+
